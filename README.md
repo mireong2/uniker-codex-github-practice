@@ -10,6 +10,11 @@ This is a safe practice repository for learning the GitHub workflow with Codex.
 - Pull a remote change.
 - Merge a feature branch.
 
+## Test note
+
+- Name: 미령
+- 테스트 글자 삽입: 테스트용 문구입니다.
+
 ## Codex prompt to try
 
 Read this repository and explain the current Git status.
@@ -20,4 +25,3 @@ Return the result as:
 - changed files
 - latest commit
 - next safe Git action
-
